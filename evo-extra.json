@@ -1,0 +1,8 @@
+{
+  "name": "WidgetManager",
+  "type": "plugin",
+  "name_in_evo": "Widget Manager",
+  "category": "Manager",
+  "description": "Evolution Dashboard Widget Manager",
+  "author": "Nicola Lambathakis"
+}
