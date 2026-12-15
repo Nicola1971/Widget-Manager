@@ -1,7 +1,7 @@
 {
   "name": "WidgetManager",
   "type": "plugin",
-  "name_in_evo": "Widget Manager",
+  "name_in_evo": "WidgetManager",
   "category": "Manager",
   "description": "Evolution Dashboard Widget Manager",
   "author": "Nicola1971",
