@@ -3,7 +3,7 @@
   "type": "plugin",
   "name_in_evo": "WidgetManager",
   "category": "Manager",
-  "description": "Evolution Dashboard Widget Manager",
+  "description": "Manage default Dashboard widgets (show/hide, resize..) for EVO 1.4.x, 3.x and 3.5.x",
   "author": "Nicola1971",
   "image": "assets/plugins/widgetmanager/thumb.webp"
 }
