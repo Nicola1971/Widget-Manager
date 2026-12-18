@@ -9,13 +9,14 @@ A small EVO plugin to hide, resize and sort default dashboard widgets
 - Widget size: 12/6/4/3
 - Menu index: sort widget order by number
 
-![screenshot](https://user-images.githubusercontent.com/7342798/30176337-5b2127c8-9402-11e7-8333-af40ed22604c.png)
+<img width="1051" height="739" alt="WidgetManager-142-config" src="https://github.com/user-attachments/assets/f012c160-0510-4b95-8642-be90af588c1c" />
 
-# Troubleshooting
 
-#### Q: Cant hide widgets 
+# Troubleshooting/Faq
+
+#### Q: Can't hide/show/resize widgets 
 
 #### R: The plugin must be the last one to run in the dashboard
 - Go to **Elements > Plugins > Edit Plugin Execution Order > OnManagerWelcomeHome** 
-- Drag **Widget Manager** Plugin BELOW all other plugins (at the bottom of the list)
+- Drag **Widget Manager** Plugin **BELOW** all other plugins (at the bottom of the list)
 - Save
