@@ -1,5 +1,5 @@
 # Widget Manager
-dashboard widget manager for EVO 1.30 +
+dashboard widget manager for EVO 1.4, amd 3.x
 
 http://www.tattoocms.it/extras/plugins/widget-manager.html
 
@@ -15,7 +15,7 @@ A small EVO plugin to hide, resize and sort default dashboard widgets
 
 #### Q: Cant hide widgets 
 
-R: 
+#### R: The plugin must be the last one to run in the dashboard
 - Go to **Elements > Plugins > Edit Plugin Execution Order > OnManagerWelcomeHome** 
 - Drag **Widget Manager** Plugin BELOW all other plugins (at the bottom of the list)
 - Save
