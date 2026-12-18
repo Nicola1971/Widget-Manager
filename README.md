@@ -1,5 +1,5 @@
 # Widget Manager
-dashboard widget manager for EVO 1.4.x and 3.x
+Dashboard widget manager for EVO 1.4.x, 3.x and 3.5.x
 
 http://www.tattoocms.it/extras/plugins/widget-manager.html
 
