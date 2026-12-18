@@ -1,5 +1,5 @@
 # Widget Manager
-dashboard widget manager for EVO 1.4, amd 3.x
+dashboard widget manager for EVO 1.4.x and 3.x
 
 http://www.tattoocms.it/extras/plugins/widget-manager.html
 
