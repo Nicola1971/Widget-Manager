@@ -1,0 +1,23 @@
+name: Attach ZIP to release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create and attach the ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ github.event.repository.name }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          git archive --format=zip --prefix="$NAME/" -o "$NAME-$TAG.zip" HEAD -- . ':!.github' ':!.gitattributes'
+          gh release upload "$TAG" "$NAME-$TAG.zip" --clobber

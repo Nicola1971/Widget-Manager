@@ -1,0 +1,19 @@
+/* WidgetManager. The accent color is the one of EvoFLAT, when it is in use */
+#wmOpen { position: absolute; z-index: 5; top: 0.2rem; right: 1.6rem; padding: 0 0.4rem; font-size: 0.6875rem; line-height: 1.2rem; text-decoration: none; color: inherit; opacity: 0.55; transition: opacity 0.15s; }
+#wmOpen:hover, #wmOpen:focus { opacity: 1; }
+#wmOpen svg { width: 0.75rem; height: 0.75rem; margin-right: 0.2rem; vertical-align: -0.1rem; fill: none; stroke: currentColor; stroke-width: 1.5; }
+#wmBar { position: sticky; z-index: 20; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.6rem 1.25rem; background-color: #fff; box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.15); }
+#wmBar span { flex: 1 1 16rem; font-size: 0.75rem; opacity: 0.75; }
+#wmBar .btn { margin: 0; }
+.darkness #wmBar { background-color: var(--darkness-grey, #202329); }
+.wm-item > .card { max-height: 15rem; overflow: hidden; margin-top: 0; outline: 1px dashed rgba(128, 128, 128, 0.5); outline-offset: -1px; }
+.wm-item > .card > .card-block, .wm-item > .card > .card-header a { pointer-events: none; }
+.wm-item.wm-hidden > .card { max-height: 5rem; opacity: 0.35; }
+.wm-item.wm-moved > .card { outline: 2px solid var(--evo-accent, #0e80cb); }
+.wm-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin: 0 0.6rem 0.3rem 0; }
+.wm-tools button { width: 1.9rem; height: 1.9rem; padding: 0; border: 1px solid rgba(128, 128, 128, 0.5); border-radius: var(--radius, 0.2rem); background: transparent; color: inherit; font-size: 1rem; line-height: 1; cursor: pointer; }
+.wm-tools button:hover:not(:disabled), .wm-tools button:focus { color: #fff; border-color: var(--evo-accent, #0e80cb); background-color: var(--evo-accent, #0e80cb); }
+.wm-tools button:disabled { opacity: 0.3; cursor: default; }
+.wm-tools select.form-control { width: auto; min-width: 0; height: 1.9rem; padding: 0 1.5rem 0 0.4rem; font-size: 0.75rem; }
+/* room for the button: the themes leave a different space above the widgets */
+#wmOpen ~ .container-body { padding-top: 2rem; }
